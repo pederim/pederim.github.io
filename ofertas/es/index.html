@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Productos de los videos</title><style>:root{--bg:#f7f7f5;--card:#fff;--ink:#1c1917;--mut:#6b6762;--acc:#ff5a1f}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--card:#1e1c1a;--ink:#f2f0ee;--mut:#a39e98}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:18px 16px 8px;max-width:960px;margin:auto}h1{font-size:22px;margin:0 0 4px}.mut{color:var(--mut);font-size:12px}
+input{width:100%;font:inherit;font-size:18px;padding:10px 12px;border-radius:10px;border:1px solid #8884;background:var(--card);color:var(--ink);margin:10px 0}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;padding:0 16px 40px;max-width:960px;margin:auto}
+.c{background:var(--card);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:80px}
+.c img{width:100%;aspect-ratio:1;object-fit:cover;background:#8882}.c div{padding:8px 10px;flex:1;display:flex;flex-direction:column;gap:4px}
+.n{font-weight:800;color:var(--acc)}.t{font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.p{font-weight:700}a.b{margin:0 10px 10px;text-align:center;background:var(--acc);color:#fff;text-decoration:none;padding:9px;border-radius:9px;font-weight:700}
+.c:target{outline:3px solid var(--acc)}
+.f{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 8px}.f a{background:var(--card);color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600;border:1px solid #8884}</style></head><body>
+<header><h1>🛒 Productos de los videos</h1><div class="mut">Enlaces de afiliado: puedo recibir una comisión sin costo extra para ti. Los precios pueden cambiar.</div>
+<input id="q" inputmode="numeric" placeholder="Escribe el nº del video" oninput="go(this.value)"></header>
+<main></main>
+<script>function go(v){v=v.replace(/\D/g,'');if(!v)return;const e=document.getElementById('p'+v);if(e){location.hash='p'+v;e.scrollIntoView({behavior:'smooth'})}}</script>
+</body></html>
